@@ -1,0 +1,116 @@
+# =========================
+# Project data and outputs
+# =========================
+
+# UK Biobank / proteomics data (large and potentially sensitive)
+/data/
+
+# Generated survival-analysis results
+/result/
+
+# Intermediate datasets created by the analysis pipelines
+**/derived_datasets/
+
+# Generated analysis tables, figures, and serialized artifacts.
+# Analysis source code (.py, .R, .ipynb) and documentation remain trackable.
+/analysis/**/*.csv
+/analysis/**/*.tsv
+/analysis/**/*.parquet
+/analysis/**/*.pkl
+/analysis/**/*.pickle
+/analysis/**/*.joblib
+/analysis/**/*.npy
+/analysis/**/*.npz
+/analysis/**/*.png
+/analysis/**/*.jpg
+/analysis/**/*.jpeg
+/analysis/**/*.pdf
+/analysis/**/*.svg
+/analysis/**/*.tif
+/analysis/**/*.tiff
+/analysis/**/*_executed.ipynb
+/analysis/**/artifacts/
+
+# Common experiment outputs and model checkpoints
+outputs/
+checkpoints/
+logs/
+*.log
+*.out
+*.err
+*.pt
+*.pth
+*.ckpt
+*.rds
+*.RDS
+*.RData
+
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter and R
+# =========================
+
+.ipynb_checkpoints/
+.Rhistory
+.Rapp.history
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# =========================
+# Secrets and local config
+# =========================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.*
+
+# Local assistant/editor settings
+/.claude/settings.local.json
+/.agents/
+/.codex/
+/.vscode/
+.idea/
+
+# =========================
+# OS and temporary files
+# =========================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+tmp/
+temp/

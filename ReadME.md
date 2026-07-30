@@ -1,0 +1,6 @@
+### 数据
+clinical_data为包含血检数据和年龄性别BMI的临床原始数据
+
+real_prot是原始的蛋白数据
+
+virtual_prot_simple储存的是生成的虚拟蛋白数据 单次采样获得

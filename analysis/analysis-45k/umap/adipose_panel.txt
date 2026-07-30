@@ -1,0 +1,12 @@
+vprot_FABP4
+vprot_CFD
+vprot_LPL
+vprot_ADIPOQ
+vprot_GPD1
+vprot_CCN5
+vprot_ADM
+vprot_ANGPTL4
+vprot_CPM
+vprot_CLMP
+vprot_INHBB
+vprot_EDN1

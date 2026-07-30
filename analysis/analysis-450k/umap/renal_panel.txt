@@ -1,0 +1,11 @@
+vprot_UMOD
+vprot_PDZK1
+vprot_RBP5
+vprot_ACY1
+vprot_GDF15
+vprot_GGT1
+vprot_REN
+vprot_NPL
+vprot_GIPC2
+vprot_FCAMR
+vprot_HAVCR1
